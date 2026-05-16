@@ -1,0 +1,153 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+}
+
+/* Main Container */
+.movie-app {
+  max-width: 900px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+.movie-title {
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+/* Search Box */
+.search-input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  outline: none;
+  font-size: 16px;
+  margin: 20px 0;
+  box-sizing: border-box;
+}
+
+.search-input:focus {
+  border-color: #2563eb;
+}
+
+/* Layout */
+.movie-sections {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/* Left + Right */
+.movies-list,
+.favorite-list {
+  flex: 1;
+}
+
+/* Section Titles */
+.section-title {
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+/* Movie Card */
+.movie-card {
+  background: #eef2ff;
+  padding: 15px;
+  border-radius: 14px;
+  margin-bottom: 15px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Movie Name */
+.movie-name {
+  margin: 0;
+  color: #1f2937;
+}
+
+/* Favorite Button */
+.favorite-btn {
+  border: none;
+  background: #ef4444;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.favorite-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Favorite Movie Item */
+.favorite-item {
+  background: #f9fafb;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Empty Text */
+.empty-text {
+  color: gray;
+  font-size: 15px;
+}
+
+/* Theme Button */
+.theme-btn {
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* DARK MODE */
+
+.dark {
+  background: #111827;
+  color: white;
+}
+
+.dark .movie-title,
+.dark .section-title,
+.dark .movie-name {
+  color: white;
+}
+
+.dark .movie-card {
+  background: #1f2937;
+}
+
+.dark .favorite-item {
+  background: #1f2937;
+  color: white;
+}
+
+.dark .search-input {
+  background: #374151;
+  color: white;
+  border: 1px solid #4b5563;
+}
+
+.dark .search-input::placeholder {
+  color: #d1d5db;
+}
+
+.dark .empty-text {
+  color: #d1d5db;
+}

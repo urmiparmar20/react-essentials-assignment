@@ -1,0 +1,206 @@
+/* .light {
+    background-color: white;
+    color: black;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.dark {
+    background-color: black;
+    color: white;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.skill-badge span {
+    border: 1px solid gray;
+    padding: 5px 10px;
+    margin: 5px;
+    display: inline-block;
+} */
+
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+}
+
+/* Main container */
+.light,
+.dark {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 40px;
+  transition: 0.3s ease;
+}
+
+/* Light Theme */
+.light {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+/* Dark Theme */
+.dark {
+  background: #111827;
+  color: white;
+}
+
+/* Theme Button */
+.light > button,
+.dark > button {
+  margin-bottom: 20px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  cursor: pointer;
+  font-size: 14px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* Profile Card */
+.profile-card {
+  width: 420px;
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.dark .profile-card {
+  background: #1f2937;
+}
+
+/* Profile Top */
+.profile-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Profile Image */
+.profile-image {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+/* Name */
+.profile-name {
+  font-size: 32px;
+  margin: 0;
+}
+
+/* Role */
+.profile-role {
+  color: gray;
+  margin-top: 5px;
+}
+
+/* Bio */
+.profile-bio {
+  margin-top: 25px;
+  line-height: 1.7;
+  font-size: 17px;
+}
+
+/* Skills */
+.skills-title {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: gray;
+}
+
+.skill-badge {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Individual Badge */
+.badge {
+  background: #eef2ff;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.dark .badge {
+  background: #374151;
+}
+
+/* Bottom Section */
+.bottom-bar {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Bottom Left */
+.bottom-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Contact Button */
+.contact-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Multiphoto */
+.multi-photo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.multi-photo img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+/* Insta Post */
+.post-image-container {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.insta-post {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.post-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.post-actions button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #f3f4f6;
+}
+
+.dark .post-actions button {
+  background: #374151;
+  color: white;
+}
